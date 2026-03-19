@@ -7,10 +7,11 @@ import org.springframework.web.client.RestTemplate;
 
 @Component
 public class BalanceQuerier {
+
     private final RestTemplate restTemplate;
 
-    public BalanceQuerier(RestTemplateBuilder builder) {
-        this.restTemplate = builder.build();
+    public BalanceQuerier(RestTemplateBuilder restTemplateBuilder) {
+        this.restTemplate = restTemplateBuilder.build();
     }
 
     public Balance query(Long userId) {

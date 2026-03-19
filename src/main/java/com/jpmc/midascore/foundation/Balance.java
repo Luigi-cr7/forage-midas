@@ -4,25 +4,35 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class Balance {
-    private float amount;
+    private String name;
+    private float balance;
 
     public Balance() {
     }
 
-    public Balance(float amount) {
-        this.amount = amount;
+    public Balance(String name, float balance) {
+        this.name = name;
+        this.balance = balance;
     }
 
-    public float getAmount() {
-        return amount;
+    public String getName() {
+        return name;
     }
 
-    public void setAmount(float amount) {
-        this.amount = amount;
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public float getBalance() {
+        return balance;
+    }
+
+    public void setBalance(float balance) {
+        this.balance = balance;
     }
 
     @Override
     public String toString() {
-        return "Balance {amount=" + amount + "}";
+        return "Balance[name='" + name + "', balance='" + balance + "']";
     }
 }
